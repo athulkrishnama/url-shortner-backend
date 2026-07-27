@@ -9,4 +9,5 @@ export const ERROR_MESSAGES = {
   EXISTING_EMAIL: 'provided email is already existing',
   INVALID_CREDENTIALS: 'Invalid email or password',
   INTERNAL_SERVER_ERROR: 'Internal server error',
+  INVALID_OR_EXPIRED_REFRESH_TOKEN: 'Invalid or expired refresh token',
 };
