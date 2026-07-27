@@ -7,5 +7,6 @@ export const ERROR_MESSAGES = {
   PASSWORD_MAX_LENGTH: `password should be atmost ${VALUES.MAX_PASSWORD_LENGTH} character long`,
   INVALID_EMAIL: 'provide a valid email',
   EXISTING_EMAIL: 'provided email is already existing',
+  INVALID_CREDENTIALS: 'Invalid email or password',
   INTERNAL_SERVER_ERROR: 'Internal server error',
 };

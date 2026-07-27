@@ -7,6 +7,7 @@ import { UserModule } from './user/user.module';
 import { MongooseModule } from '@nestjs/mongoose';
 import { HashServiceService } from './hash-service/hash-service.service';
 import { HashServiceModule } from './hash-service/hash-service.module';
+import { JwtModule } from './jwt/jwt.module';
 
 @Module({
   imports: [
@@ -21,6 +22,7 @@ import { HashServiceModule } from './hash-service/hash-service.module';
     UserModule,
     MongooseModule.forRoot(process.env.MONGODB_URI!),
     HashServiceModule,
+    JwtModule,
   ],
   controllers: [AppController],
   providers: [AppService, HashServiceService],

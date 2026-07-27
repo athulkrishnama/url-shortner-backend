@@ -2,8 +2,12 @@ import { ConfigService, ConfigType, registerAs } from '@nestjs/config';
 import { z } from 'zod';
 
 export const envSchema = z.object({
-  MONGODB_URI: z.url(),
+  MONGODB_URI: z.string().url(),
   PORT: z.coerce.number().min(1).max(65535),
+  ACCESS_TOKEN_SECRET: z.string(),
+  ACCESS_TOKEN_EXPIRES_IN: z.string().default('15m'),
+  REFRESH_TOKEN_SECRET: z.string(),
+  REFRESH_TOKEN_EXPIRES_IN: z.string().default('7d'),
 });
 
 export const registerENV = registerAs('ENV', () =>
