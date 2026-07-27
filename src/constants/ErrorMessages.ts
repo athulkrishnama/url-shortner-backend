@@ -10,4 +10,6 @@ export const ERROR_MESSAGES = {
   INVALID_CREDENTIALS: 'Invalid email or password',
   INTERNAL_SERVER_ERROR: 'Internal server error',
   INVALID_OR_EXPIRED_REFRESH_TOKEN: 'Invalid or expired refresh token',
+  MISSING_ACCESS_TOKEN: 'Access token is missing',
+  INVALID_OR_EXPIRED_ACCESS_TOKEN: 'Invalid or expired access token',
 };
