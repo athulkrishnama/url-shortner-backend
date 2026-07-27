@@ -1,0 +1,6 @@
+export const VALUES = {
+  MAX_NAME_LENGTH: 16,
+  MIN_NAME_LENGTH: 3,
+  MAX_PASSWORD_LENGTH: 16,
+  MIN_PASSWAORD_LENGTH: 8,
+} as const;
