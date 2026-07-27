@@ -8,6 +8,8 @@ import { MongooseModule } from '@nestjs/mongoose';
 import { HashServiceService } from './hash-service/hash-service.service';
 import { HashServiceModule } from './hash-service/hash-service.module';
 import { JwtModule } from './jwt/jwt.module';
+import { UrlModule } from './url/url.module';
+import { RedirectModule } from './redirect/redirect.module';
 
 @Module({
   imports: [
@@ -23,6 +25,8 @@ import { JwtModule } from './jwt/jwt.module';
     MongooseModule.forRoot(process.env.MONGODB_URI!),
     HashServiceModule,
     JwtModule,
+    UrlModule,
+    RedirectModule,
   ],
   controllers: [AppController],
   providers: [AppService, HashServiceService],
