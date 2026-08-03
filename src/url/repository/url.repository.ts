@@ -1,7 +1,7 @@
-import { Url, UrlDocument } from '../schema/url.schema';
+import { UrlDocument } from '../schema/url.schema';
+import { BaseRepository } from '../../common/repository/base.repository';
 
-export abstract class UrlRepository {
-  abstract create(url: Partial<Url>): Promise<UrlDocument>;
+export abstract class UrlRepository extends BaseRepository<UrlDocument> {
   abstract findByShortCode(shortCode: string): Promise<UrlDocument | null>;
   abstract findAllByUser(
     userId: string,
